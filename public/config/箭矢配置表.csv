@@ -1,0 +1,3 @@
+箭矢ID,名称,spine路径,特殊能力,速度
+id,name,spinejson,type,speed
+js_5001,普通箭矢,assets/spine/weapon/normal/skeleton.json,normal,1200

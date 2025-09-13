@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Game TD</title>
+    <style>
+      html, body { height: 100%; margin: 0; }
+      body { background: #000; color: #fff; }
+      #app { position: fixed; inset: 0; display: block; overflow: hidden; }
+      #stage { position: relative; width: 100%; height: 100%; display: block; overflow: hidden; }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <div id="stage" aria-label="stage"></div>
+    </div>
+    <!-- 运行时全局：由 /public 复制到根路径后可通过 /runtime/* 访问 -->
+    <script src="./runtime/spine-core.js"></script>
+    <script src="./runtime/spine-webgl.js"></script>
+    <script src="./runtime/xlsx.full.min.js"></script>
+    <!-- ESM 入口 -->
+    <script type="module" src="./src/app/main.js"></script>
+  </body>
+  </html>

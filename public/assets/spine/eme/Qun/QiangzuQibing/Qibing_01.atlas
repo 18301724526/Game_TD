@@ -1,0 +1,62 @@
+
+Qibing_01.png
+size: 173,196
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+s1
+  rotate: true
+  xy: 45, 48
+  size: 71, 124
+  orig: 71, 124
+  offset: 0, 0
+  index: -1
+sd
+  rotate: false
+  xy: 2, 178
+  size: 89, 16
+  orig: 89, 16
+  offset: 0, 0
+  index: -1
+shangbanshen
+  rotate: true
+  xy: 88, 4
+  size: 66, 76
+  orig: 66, 76
+  offset: 0, 0
+  index: -1
+t1
+  rotate: true
+  xy: 2, 157
+  size: 20, 57
+  orig: 20, 57
+  offset: 0, 0
+  index: -1
+t2
+  rotate: true
+  xy: 93, 177
+  size: 18, 54
+  orig: 21, 56
+  offset: 0, 2
+  index: -1
+t3
+  rotate: false
+  xy: 16, 4
+  size: 30, 67
+  orig: 30, 67
+  offset: 0, 0
+  index: -1
+t4
+  rotate: 270
+  xy: 48, 5
+  size: 22, 55
+  orig: 25, 55
+  offset: 0, 0
+  index: -1
+zhu
+  rotate: false
+  xy: 2, 68
+  size: 167, 126
+  orig: 167, 130
+  offset: 0, 4
+  index: -1

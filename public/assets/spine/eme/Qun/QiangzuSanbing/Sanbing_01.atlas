@@ -1,0 +1,55 @@
+
+Sanbing_01.png
+size: 148,234
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+body
+  rotate: false
+  xy: 2, 77
+  size: 78, 155
+  orig: 78, 155
+  offset: 0, 0
+  index: -1
+sd
+  rotate: false
+  xy: 2, 3
+  size: 106, 19
+  orig: 106, 19
+  offset: 0, 0
+  index: -1
+yb
+  rotate: false
+  xy: 118, 8
+  size: 27, 74
+  orig: 27, 74
+  offset: 0, 0
+  index: -1
+ybx
+  rotate: false
+  xy: 117, 147
+  size: 22, 26
+  orig: 22, 26
+  offset: 0, 0
+  index: -1
+yt
+  rotate: false
+  xy: 76, 124
+  size: 44, 108
+  orig: 44, 108
+  offset: 0, 0
+  index: -1
+zb
+  rotate: true
+  xy: 21, 59
+  size: 86, 110
+  orig: 86, 110
+  offset: 0, 0
+  index: -1
+zt
+  rotate: true
+  xy: 34, 24
+  size: 45, 88
+  orig: 45, 88
+  offset: 0, 0
+  index: -1

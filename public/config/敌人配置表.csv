@@ -1,0 +1,4 @@
+敌人id,名称,spine路径,生命值,移动速度,攻击力,攻击冷却,攻击距离,受击骨骼
+id,name,spinejson,health,walkspeed,dmg,attackCD,attackRange,hitBone
+id_2001,羌族散兵,assets/spine/eme/Qun/QiangzuSanbing/Sanbing_01.json,20,50,1,5,80,hit
+id_2002,羌族骑兵,assets/spine/eme/Qun/QiangzuQibing/Qibing_01.json,50,100,2,8,80,hit

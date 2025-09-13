@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+
+# builds
+dist/
+build/
+out/
+
+# env/IDE
+.env*
+.DS_Store
+.vscode/
+*.log
+
+# cache
+.tmp/
+.temp/
+.cache/
