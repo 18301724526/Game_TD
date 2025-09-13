@@ -1,9 +1,12 @@
-﻿// src/integration/default-level.js
-// 鍗曚竴鑱岃矗锛氫粠娓告垙閰嶇疆琛ㄨ鍙栭粯璁ゅ叧鍗?ID锛堟棤纭紪鐮侊級
+// src/integration/default-level.js
+// 单一职责：从游戏配置表读取默认关卡ID（无渲染依赖）
 import { loadCsvKeyValue } from '../core/csv.js'
 
 /**
- * 璇诲彇 ./config/娓告垙閰嶇疆琛?csv 鐨勯粯璁ゅ叧鍗?ID锛堢浉瀵硅矾寰勶紝鏃犵粷瀵规牴锛? * 绾﹀畾锛氱浜岃涓鸿〃澶达紝绗笁琛岃捣涓烘暟鎹紙瑙?csv.js 鐨?range 澶勭悊锛? * 鍏佽鍒楀悕锛氫腑鏂囥€愰粯璁ゅ叧鍗D銆戞垨鑻辨枃銆恉efaultLevelId銆? * @returns {Promise<string>}
+ * 读取 ./config/游戏配置表.csv 的“默认关卡ID”（使用相对路径，无魔法路径）
+ * 约定：第一行为表头，第三行起为数据（参见 csv.js 的 range 处理）
+ * 允许列名：中文“默认关卡ID”或英文“defaultLevelId”
+ * @returns {Promise<string>}
  */
 export async function getDefaultLevelId() {
   // 从游戏配置表读取默认关卡ID（支持中文/英文键名）
